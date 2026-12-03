@@ -369,20 +369,6 @@ The quick configuration is intended for functional verification. The full config
 
 Completed runs can be reused when restarting experiments with the same configuration and output directory.
 
-## Google Colab Support
-
-The project includes a Jupyter Notebook demonstration.
-
-To run it in Google Colab:
-
-1. Upload the AegisSchedRL ZIP archive.
-2. Extract the repository.
-3. Set the working directory to the extracted project root.
-4. Open `notebooks/Quick_Demo.ipynb`.
-5. Execute the notebook cells.
-
-The Python simulation backend does not require Java or Maven.
-
 ## Software Citation Metadata
 
 ```yaml
