@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24779558.svg)](https://doi.org/10.5281/zenodo.24779558)
 # AegisSchedRL
 
 ## Adaptive Task Scheduling and Load Balancing in Edge–Cloud Environments Using Guarded Actor–Critic Reinforcement Learning
