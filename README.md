@@ -149,19 +149,13 @@ AegisSchedRL/
 ├── verification/
 │   ├── runs.csv
 │   ├── summary.csv
-│   ├── statistics.csv
 │   ├── config.json
-│   ├── delay_ms.png
-│   ├── sla.png
-│   ├── test_log.txt
 │   └── smoke_log.txt
 │
 ├── requirements.txt
 ├── run.py
 ├── suite.py
 ├── generate_workloads.py
-├── CITATION.cff
-├── .gitignore
 └── README.md
 ```
 
