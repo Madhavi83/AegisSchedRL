@@ -1,0 +1,3 @@
+lagrangian heavy 0 SLA 69.23
+masked heavy 0 SLA 82.05
+aegis heavy 0 SLA 82.05

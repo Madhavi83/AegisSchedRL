@@ -1,0 +1,34 @@
+edges: 10
+clouds: 3
+horizon: 3600
+dt: 0.1
+burst_period: 30
+seeds: 30
+episodes: 200
+rollout: 2048
+batch: 64
+updates: 10
+actor_lr: 0.0003
+critic_lr: 0.001
+gamma: 0.99
+lambda: 0.95
+clip: 0.2
+entropy: 0.01
+value_coef: 0.5
+cpu_limit: 0.9
+memory_limit: 0.9
+queue_limit: 0.9
+energy_reserve: 0.1
+latency_limit_ms: 80
+edge_preference_ms: 15
+energy_per_mi: 0.0002
+energy_per_mb: 0.02
+energy_scale: 3
+delay_scale: 1000
+weights: [0.30, 0.15, 0.20, 0.30, 0.05]
+fallback_weights: [0.4, 0.4, 0.2]
+noise: 0
+stale: 0
+outage: 0
+background: 0.15
+network_noise: 0.1
