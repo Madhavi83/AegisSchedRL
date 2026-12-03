@@ -139,9 +139,6 @@ AegisSchedRL/
 │   ├── pilot.yaml
 │   └── full.yaml
 │
-├── docs/
-│   └── methodology.md
-│
 ├── tests/
 │   └── test_core.py
 │
