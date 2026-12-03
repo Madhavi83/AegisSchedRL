@@ -366,13 +366,3 @@ The implementation supports:
 The quick configuration is intended for functional verification. The full configuration supports extended experimental evaluation.
 
 Completed runs can be reused when restarting experiments with the same configuration and output directory.
-
-## Software Citation Metadata
-
-```yaml
-cff-version: 1.2.0
-message: "Cite the associated AegisSchedRL manuscript and identify this reconstructed implementation separately."
-title: "AegisSchedRL: Guarded Actor–Critic Edge–Cloud Scheduling (Python reconstruction)"
-type: software
-version: 0.1.0
-```
