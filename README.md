@@ -10,8 +10,6 @@ The framework combines reinforcement learning with deterministic feasibility val
 
 The implementation includes an event-driven Edge–Cloud simulator, independent PyTorch Actor and Critic networks, proposal-level PPO learning, six feasibility checks, deterministic fallback scheduling, task deferral, multiple baseline algorithms, and comprehensive experimental evaluation tools.
 
-The current implementation uses a Python-based simulation backend.
-
 ## Key Contributions
 
 - Guarded Actor–Critic reinforcement learning architecture for adaptive task scheduling.
